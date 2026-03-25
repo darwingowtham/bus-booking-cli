@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Getting Started
 
 Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
@@ -16,3 +17,7 @@ Meanwhile, the compiled output files will be generated in the `bin` folder by de
 ## Dependency Management
 
 The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+=======
+# bus-booking-cli
+A simple Java-based Command Line Interface (CLI) Bus Reservation System. Allows users to view available buses, book tickets, and check reservations directly from the terminal.
+>>>>>>> a802232b0812f69cf3d552a0623e55a07971e4c8
